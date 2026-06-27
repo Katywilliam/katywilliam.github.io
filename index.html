@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marie Louise Cathérine William — Développeuse Web Full-Stack à Dakar, Sénégal." />
+  <title>Marie Louise Cathérine William — Développeuse Web Full-Stack</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">Marie Louise Cathérine William<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about"    data-i18n="nav_about">À propos</a></li>
+      <li><a href="#skills"   data-i18n="nav_skills">Compétences</a></li>
+      <li><a href="#projects" data-i18n="nav_projects">Projets</a></li>
+      <li><a href="#parcours" data-i18n="nav_parcours">Parcours</a></li>
+      <li><a href="#contact"  data-i18n="nav_contact">Contact</a></li>
+      <li>
+        <div class="lang-toggle">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </li>
+    </ul>
+    <button class="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile-menu">
+    <a href="#about"    data-i18n="nav_about">À propos</a>
+    <a href="#skills"   data-i18n="nav_skills">Compétences</a>
+    <a href="#projects" data-i18n="nav_projects">Projets</a>
+    <a href="#parcours" data-i18n="nav_parcours">Parcours</a>
+    <a href="#contact"  data-i18n="nav_contact">Contact</a>
+    <div class="lang-toggle" style="width:fit-content;margin-top:8px;">
+      <button class="lang-btn active" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-shape"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text">
+
+        <h1 class="hero-title">
+          <span class="typed-line" data-i18n="hero_line1">Marie Louise Cathérine William</span>
+          <span class="serif-line">Développeuse<br><em>Full-Stack</em></span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero_sub">
+          Développeuse web full-stack passionnée par la création d'expériences numériques utiles et bien conçues — de la base de données à l'interface.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            <span data-i18n="hero_cta1">Voir mes projets</span>
+          </a>
+          <a href="#contact" class="btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span data-i18n="hero_cta2">Me contacter</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-avatar">ML</div>
+          <h3 data-i18n="hero_line1">Marie Louise Cathérine William</h3>
+          <p class="card-title" data-i18n="hero_title">Développeuse Full-Stack</p>
+          <p class="card-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-i18n="hero_location">Dakar, Sénégal</span>
+          </p>
+          <div class="skill-bars">
+            <div class="skill-bar-row">
+              <span class="skill-bar-label">Laravel</span>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-bar-row">
+              <span class="skill-bar-label">JavaScript</span>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-bar-row">
+              <span class="skill-bar-label">MySQL</span>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78%"></div></div>
+            </div>
+            <div class="skill-bar-row">
+              <span class="skill-bar-label">Figma</span>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label" data-i18n="about_label">À propos</span>
+        <h2 data-i18n="about_title">Code, design &amp; passion du web</h2>
+        <p data-i18n="about_p1">Étudiante en L3 Informatique à l'UNCHK de Dakar, je conçois des applications web robustes et intuitives, avec une attention particulière à l'expérience utilisateur et à la qualité du code.</p>
+        <p data-i18n="about_p2">Mon projet phare TerangaService reflète ma capacité à gérer un produit full-stack de bout en bout — de la modélisation de base de données à l'interface responsive, en passant par l'architecture Laravel.</p>
+        <p data-i18n="about_p3">Parallèlement à mes études, j'ai développé des compétences en marketing digital et e-commerce, ce qui me permet d'adopter une vision globale des projets numériques.</p>
+        <div class="about-stats">
+          <div class="stat-card reveal reveal-delay-1">
+            <span class="stat-number" data-i18n="stat1_n">28+</span>
+            <span class="stat-desc"  data-i18n="stat1_d">Vues Blade développées</span>
+          </div>
+          <div class="stat-card reveal reveal-delay-2">
+            <span class="stat-number" data-i18n="stat2_n">3</span>
+            <span class="stat-desc"  data-i18n="stat2_d">Rôles utilisateurs gérés</span>
+          </div>
+          <div class="stat-card reveal reveal-delay-3">
+            <span class="stat-number" data-i18n="stat3_n">L3</span>
+            <span class="stat-desc"  data-i18n="stat3_d">Informatique · UNCHK</span>
+          </div>
+          <div class="stat-card reveal reveal-delay-4">
+            <span class="stat-number" data-i18n="stat4_n">100%</span>
+            <span class="stat-desc"  data-i18n="stat4_d">Projets livrés sur GitHub</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-certs reveal reveal-delay-2">
+        <h3 data-i18n="cert_title">Certifications</h3>
+        <div class="cert-item">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div>
+            <p class="cert-name">Développement Web avec Intelligence Artificielle</p>
+            <p class="cert-org">Certification professionnelle</p>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div>
+            <p class="cert-name">Marketing Digital</p>
+            <p class="cert-org">Certification professionnelle</p>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div>
+            <p class="cert-name">E-Commerce</p>
+            <p class="cert-org">Certification professionnelle</p>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div>
+            <p class="cert-name">L3 Informatique</p>
+            <p class="cert-org">UNCHK — Université Cheikh Hamidou Kane, Dakar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="skills-intro">
+      <div class="reveal">
+        <span class="section-label" data-i18n="skills_label">Compétences</span>
+        <h2 data-i18n="skills_title">Ma stack technique</h2>
+        <p class="skills-desc" data-i18n="skills_desc">Un ensemble de technologies maîtrisées, du back-end robuste à l'interface élégante.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal reveal-delay-1">
+          <p class="skill-cat-title">Back-End</p>
+          <div class="skill-pills">
+            <span class="skill-pill">PHP 8</span>
+            <span class="skill-pill">Laravel 10</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">REST API</span>
+            <span class="skill-pill">Merise / MCD</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-2">
+          <p class="skill-cat-title">Front-End</p>
+          <div class="skill-pills">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Bootstrap 5</span>
+            <span class="skill-pill">Alpine.js</span>
+            <span class="skill-pill">Blade</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-3">
+          <p class="skill-cat-title">Outils &amp; Design</p>
+          <div class="skill-pills">
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Chart.js</span>
+            <span class="skill-pill">XAMPP</span>
+            <span class="skill-pill">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-4">
+          <p class="skill-cat-title">En apprentissage</p>
+          <div class="skill-pills">
+            <span class="skill-pill learning">Python</span>
+            <span class="skill-pill learning">IA / ML</span>
+            <span class="skill-pill learning">Vue.js</span>
+            <span class="skill-pill learning">Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projects" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label" data-i18n="proj_label">Projets</span>
+      <h2 data-i18n="proj_title">Ce que j'ai construit</h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- TerangaService -->
+      <div class="project-card featured reveal">
+        <div class="project-visual teranga">
+          <span class="project-badge" data-i18n="proj1_badge">Projet phare</span>
+          <p class="project-logo-text">Teranga<span>Service</span></p>
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="80" stroke="white" stroke-width="1.5"/>
+            <circle cx="100" cy="100" r="55" stroke="white" stroke-width="1"/>
+            <circle cx="100" cy="100" r="30" stroke="white" stroke-width="0.5"/>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3>TerangaService</h3>
+          <p data-i18n="proj1_desc">Plateforme de mise en relation entre clients et prestataires de services à domicile à Dakar. Architecture Laravel 10 multi-rôles, dashboard admin Chart.js, chatbot IA, interface responsive Bootstrap 5.</p>
+          <div class="project-tags">
+            <span class="tag">Laravel 10</span>
+            <span class="tag">PHP 8</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Bootstrap 5</span>
+            <span class="tag">Alpine.js</span>
+            <span class="tag">Chart.js</span>
+            <span class="tag">Blade</span>
+            <span class="tag">Figma</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Katywilliam/TerangaService" target="_blank" rel="noopener" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span data-i18n="proj_github">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- L'Univers Suuda -->
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-visual lunivers">
+          <span class="project-badge" data-i18n="proj2_badge">Projet web</span>
+          <p class="project-logo-text">L'Univers <span>Suuda</span></p>
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="4" fill="white" opacity="0.8"/>
+            <circle cx="60"  cy="70"  r="2" fill="white" opacity="0.5"/>
+            <circle cx="150" cy="80"  r="3" fill="white" opacity="0.4"/>
+            <circle cx="40"  cy="140" r="2" fill="white" opacity="0.6"/>
+            <circle cx="160" cy="150" r="2" fill="white" opacity="0.3"/>
+            <circle cx="120" cy="50"  r="1.5" fill="white" opacity="0.5"/>
+            <ellipse cx="100" cy="100" rx="70" ry="30" stroke="white" stroke-width="0.8" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3>L'Univers Suuda</h3>
+          <p data-i18n="proj2_desc">Plateforme e-commerce de mode & accessoires luxe multi-pages — catalogue femme, homme, accessoires, panier, inscription et contact. Design immersif avec palette or & noir, typographie Playfair Display et animations CSS soignées.</p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">E-commerce</span>
+            <span class="tag">Design luxe</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Katywilliam" target="_blank" rel="noopener" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span data-i18n="proj_github">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PARCOURS -->
+<section id="parcours" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label" data-i18n="parc_label">Parcours</span>
+      <h2 data-i18n="parc_title">Mon chemin</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <p class="timeline-date">2024 — En cours</p>
+        <p class="timeline-title">L3 Informatique</p>
+        <p class="timeline-org">UNCHK — Université Cheikh Hamidou Kane, Dakar</p>
+        <p class="timeline-desc">Développement de TerangaService en équipe (Scrum), architecture Laravel 10, modélisation Merise, gestion de projet agile, full-stack development.</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-dot"></div>
+        <p class="timeline-date">2023 — 2024</p>
+        <p class="timeline-title">Entrepreneur Digitale Indépendante</p>
+        <p class="timeline-org">Dakar, Sénégal</p>
+        <p class="timeline-desc">Création et gestion de projets numériques en freelance. Développement de compétences en marketing digital, e-commerce et gestion de clientèle.</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-dot"></div>
+        <p class="timeline-date">2023</p>
+        <p class="timeline-title">Certification Développement Web avec IA</p>
+        <p class="timeline-org">Formation professionnelle</p>
+        <p class="timeline-desc">Intégration de l'intelligence artificielle dans les workflows de développement web. APIs, automatisation, et outils IA appliqués au développement.</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-3">
+        <div class="timeline-dot"></div>
+        <p class="timeline-date">2022 — 2023</p>
+        <p class="timeline-title">Hôtesse Bilingue</p>
+        <p class="timeline-org">Événements professionnels — Dakar</p>
+        <p class="timeline-desc">Animation d'événements professionnels en français et anglais. Développement des compétences de communication, de représentation et d'adaptabilité.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-label" data-i18n="contact_label">Contact</span>
+        <h2 data-i18n="contact_title">Travaillons ensemble</h2>
+        <p data-i18n="contact_sub">Une idée de projet, une question ou une opportunité ? N'hésitez pas à me contacter.</p>
+        <div class="contact-links">
+          <a href="mailto:katywilliam307@gmail.com" class="contact-link-item">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <span data-i18n="contact_mail">katywilliam307@gmail.com</span>
+          </a>
+
+          <a href="tel:+221778790767" class="contact-link-item">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l.94-.94a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <span>+221 77 879 07 67</span>
+          </a>
+          <a href="https://github.com/Katywilliam" target="_blank" rel="noopener" class="contact-link-item">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <span data-i18n="contact_gh">github.com/Katywilliam</span>
+          </a>
+          <a href="https://linkedin.com/in/marie-louise-cath%C3%A9rine-william-71027a3b2" target="_blank" rel="noopener" class="contact-link-item">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" width="18" height="18">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0h4.8v2.19h.07C13.2 8.84 14.9 8 16.8 8c4.96 0 5.88 3.27 5.88 7.52V24h-5v-7.5c0-1.79-.03-4.1-2.5-4.1-2.5 0-2.88 1.95-2.88 3.97V24H7.5V8z"/>
+              </svg>
+            </div>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://behance.net" target="_blank" rel="noopener" class="contact-link-item">
+            <div class="contact-link-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12h6.5a3 3 0 0 0 0-6H1v12h7a3.5 3.5 0 0 0 0-7H1"/><line x1="15" y1="8" x2="23" y2="8"/><path d="M23 14H15a4 4 0 0 0 8 0"/></svg>
+            </div>
+            <span>Behance</span>
+          </a>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="form_name">Prénom &amp; Nom</label>
+              <input type="text" data-i18n-placeholder="form_name" placeholder="Prénom & Nom" required />
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_email">Email</label>
+              <input type="email" data-i18n-placeholder="form_email" placeholder="Email" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_subject">Sujet</label>
+            <input type="text" data-i18n-placeholder="form_subject" placeholder="Sujet" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="form_message">Votre message</label>
+            <textarea rows="5" data-i18n-placeholder="form_message" placeholder="Votre message" required></textarea>
+          </div>
+          <button type="submit" class="btn-send">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span data-i18n="form_send">Envoyer le message</span>
+          </button>
+          <div id="form-success" class="form-success" data-i18n="form_ok">
+            Message envoyé ! Je vous répondrai dans les meilleurs délais.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <p class="footer-copy" data-i18n="footer_copy">© 2025 Marie Louise Cathérine William — Développeuse Web Full-Stack</p>
+    <div class="footer-links">
+      <a href="https://github.com/Katywilliam" target="_blank" rel="noopener">GitHub</a>
+      <a href="#hero" data-i18n="footer_top">Haut de page</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
